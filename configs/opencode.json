@@ -1,0 +1,15 @@
+{
+  "mcp": {
+    "termplot": {
+      "type": "local",
+      "command": ["python3", "/path/to/termplot-mcp/server.py"],
+      "enabled": true
+    }
+  },
+  "command": {
+    "plot": {
+      "template": "Create a terminal-based ASCII/Unicode plot for the following request. Use the termplot MCP tools (line_plot, scatter_plot, bar_plot, histogram, box_plot, heatmap, spy_plot, density_2d, contour_plot, polar_plot) to render the visualization. Choose the most appropriate plot type, set meaningful titles and labels, and present the output to the user.",
+      "description": "Generate a terminal plot"
+    }
+  }
+}
